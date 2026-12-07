@@ -9,6 +9,6 @@ Open `index.html` in a browser, or run `python3 -m http.server` in this folder a
 Hosted on Cloudflare (Workers & Pages, imported from this repository). Leave the build command empty and set the output folder to `/`. Every push to `main` goes live.
 
 ## Still to do
-- Photo placeholders: the grocery basket (home, About section) and the friends-sharing-food band (home) still need photos.
+- Photo placeholders: the friends-sharing-food band (home) still needs a photo.
 - Contact and newsletter forms: the Submit and Sign Up buttons aren't wired up yet.
 - Footer links: Substack, Instagram and the Contact email are placeholders.
